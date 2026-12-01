@@ -1,0 +1,21 @@
+SCHOOLWATCH — CLASS 12 COMPUTER VISION PROJECT
+
+Aim:
+Create an Android prototype that monitors an authorized phone camera or RTSP CCTV stream
+and logs motion events using OpenCV.
+
+Modules:
+1. Camera input
+2. Image preprocessing
+3. Frame differencing and thresholding
+4. Motion event logging
+5. Snapshot storage
+6. Event history UI
+
+Privacy:
+Use only with school approval and visible notice. No face recognition, audio capture,
+covert recording, or cloud upload. Store captures locally and restrict app access.
+
+Build output:
+APK is produced by running `buildozer android debug` on Ubuntu/WSL2 after installing
+the dependencies described in README.md.
