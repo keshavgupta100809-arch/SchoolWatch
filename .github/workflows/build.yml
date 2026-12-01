@@ -40,5 +40,4 @@ jobs:
         with:
           name: SchoolWatch-debug-apk
           path: bin/*.apk
-          if-no-files-fo
-          und: error
+
